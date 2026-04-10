@@ -1,0 +1,17 @@
+.pageWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.inputs{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 61px;
+}

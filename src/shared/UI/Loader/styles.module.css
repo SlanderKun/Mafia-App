@@ -1,0 +1,24 @@
+.loaderWrapper {
+    background-color: var(--bg);
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    color: white;
+    user-select: none;
+}
+.loaderImageWrapper{
+    width: 350px;
+    height: 350px;
+}
+.loaderImageWrapper img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.loaderImageWrapper{
+
+}
