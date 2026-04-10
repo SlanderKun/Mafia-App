@@ -1,9 +1,4 @@
-.inputRow {}
-
-.inputRoot {}
-
-.inputEl {}
-
-.clearButton {}
-
-.clearIcon {}
+.wrapper {
+  width: 100%;
+  margin-bottom: 12px;
+}

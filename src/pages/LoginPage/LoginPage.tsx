@@ -1,16 +1,12 @@
-import React from "react";
-import styles from "./styles.module.css";
-import LoginLogo from "../../components/LoginPageComponents/LoginLogo/LoginLogo";
-import LoginForm from "../../components/LoginPageComponents/LoginForm/LoginForm.tsx";
+import { LoginForm } from '../../components/LoginPageComponents/LoginForm/LoginForm';
+import s from './styles.module.css';
 
-const LoginPage: React.FC = () => {
-
+export const LoginPage = () => {
   return (
-    <div className={styles.pageWrapper}>
-      <LoginLogo />
-      <LoginForm />
+    <div className={s.wrapper}>
+      <div className={s.card}>
+        <LoginForm />
+      </div>
     </div>
   );
 };
-
-export default LoginPage;

@@ -1,23 +1,15 @@
-import React from "react";
-import { Button } from "@mui/material";
-import styles from "./styles.module.css";
+import { Button } from '../../../shared/UI/Button/Button';
+import s from './styles.module.css';
 
-type Props = {
-  disabled?: boolean;
-};
+interface Props {
+  onClick?: () => void;
+  text: string;
+}
 
-const LoginSubmitButton: React.FC<Props> = ({ disabled }) => {
+export const LoginSubmitButton = ({ onClick, text }: Props) => {
   return (
-    <Button
-      type="submit"
-      disabled={disabled}
-      variant="text"
-
-    >
-      LOGIN
-    </Button>
+    <div className={s.container}>
+      <Button onClick={onClick}>{text}</Button>
+    </div>
   );
 };
-
-export default LoginSubmitButton;
-

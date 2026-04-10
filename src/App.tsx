@@ -1,13 +1,7 @@
-import './App.css'
-import AppRoutes from "./Routers/AppRoutes.tsx";
+import { AppRouter } from './Routers/AppRouter';
 
 function App() {
-
-  return (
-    <>
-      <AppRoutes/>
-    </>
-  )
+  return <AppRouter />;
 }
 
-export default App
+export default App;

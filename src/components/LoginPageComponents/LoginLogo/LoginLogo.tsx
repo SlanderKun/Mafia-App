@@ -1,18 +1,11 @@
-import React from "react";
-import logo from "../../../shared/assets/png/mafiaLogo.png"
-import styles from "./styles.module.css";
+import mafiaLogo from '../../../shared/assets/png/mafiaLogo.png';
+import s from './styles.module.css';
 
-type Props = {
-  src?: string;
-};
-
-const LoginLogo: React.FC<Props> = () => {
+export const LoginLogo = () => {
   return (
-    <div className={styles.logoWrapper}>
-      <img src={logo} alt="logo" />
+    <div className={s.container}>
+      <img src={mafiaLogo} alt="Mafia Logo" className={s.logo} />
+      <h1 className={s.title}>ВХОД</h1>
     </div>
   );
 };
-
-export default LoginLogo;
-

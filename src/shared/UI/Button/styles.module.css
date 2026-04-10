@@ -1,0 +1,17 @@
+.button {
+  width: 100%;
+  padding: 14px;
+  background-color: var(--gold);
+  color: black;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(212, 175, 55, 0.2);
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: var(--gold-light);
+}
